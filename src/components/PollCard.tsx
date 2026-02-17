@@ -1,4 +1,3 @@
-import React from 'react';
 import type { Poll } from '../types';
 import { usePollStore } from '../store/usePollStore';
 import { BarChart2, Trash2 } from 'lucide-react';
